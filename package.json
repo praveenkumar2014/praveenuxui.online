@@ -1,0 +1,25 @@
+{
+  "name": "praveenuxui-online",
+  "version": "1.0.0",
+  "description": "Portfolio of Praveen Kumar - 200+ production-grade DESIGN.md design systems for the world's best apps.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.cjs",
+    "dev": "node server.cjs",
+    "build": "node scripts/parse.cjs && node scripts/generate.cjs && node scripts/update_html.cjs",
+    "test": "node scripts/test.cjs"
+  },
+  "keywords": [
+    "design-systems",
+    "ios-design",
+    "swiftui",
+    "jetpack-compose",
+    "expo",
+    "ux-ui",
+    "praveen"
+  ],
+  "author": "Praveen Kumar <praveen@uxui.online>",
+  "license": "MIT"
+}
